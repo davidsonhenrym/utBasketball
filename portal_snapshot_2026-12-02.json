@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T10:14:56.294614",
-  "total": 3,
+  "generated_at": "2026-12-02T15:52:28.490521",
+  "total": 2,
   "watchlist_in_portal": [],
   "players": [
     {
@@ -24,17 +24,6 @@
       "nil": "",
       "date": "",
       "url": "https://www.on3.com/nil/rankings/player/nil-valuations/"
-    },
-    {
-      "source": "ON3",
-      "name": "Rivals300",
-      "from": "",
-      "to": "",
-      "pos": "",
-      "stars": "",
-      "nil": "",
-      "date": "",
-      "url": "https://www.on3.com/rivals/rankings/player/football/2027/"
     }
   ]
 }
